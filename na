@@ -1,0 +1,3 @@
+git remote add origin https://github.com/SamWeninger/resume/tree/main
+git branch -M main
+git push -u origin main
